@@ -1,0 +1,190 @@
+/* ==========================================================================
+   A4 Print Stylesheet (Resume-First, Zero Dark Ink Waste, 1–2 Pages)
+   ========================================================================== */
+@page {
+  size: A4;
+  margin: 13mm 15mm;
+}
+
+* {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+body {
+  background: #ffffff !important;
+  color: #111111 !important;
+  font-size: 10pt;
+  line-height: 1.48;
+}
+
+/* 隐藏全部非印刷元素与交互控件 */
+.site-nav,
+.hero-dust,
+.hero-visual,
+.hero-actions,
+.btn-print,
+.btn-copy,
+.btn-drawer,
+.btn-cert-view,
+.more-projects-wrap,
+.footer-print-link,
+.overlay-backdrop,
+.drawer,
+.lightbox,
+.toast {
+  display: none !important;
+}
+
+/* 首屏暗海坍缩为白底黑字紧凑简历抬头 */
+.hero {
+  background: #ffffff !important;
+  border-bottom: 1.5pt solid #14202B !important;
+  padding: 0 0 10pt !important;
+}
+
+.hero-inner {
+  display: block !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+.hero-content,
+.hero-content * {
+  color: #111111 !important;
+  filter: none !important;
+  opacity: 1 !important;
+  animation: none !important;
+}
+
+.hero-eyebrow {
+  margin-bottom: 4pt !important;
+  font-size: 9pt !important;
+  color: #444444 !important;
+}
+
+.status-dot {
+  display: none !important;
+}
+
+.hero-name-row {
+  margin-bottom: 4pt !important;
+}
+
+.hero-name {
+  font-size: 19pt !important;
+  line-height: 1.2 !important;
+}
+
+.hero-name-en {
+  font-size: 10pt !important;
+  color: #555555 !important;
+}
+
+.hero-headline {
+  font-size: 10pt !important;
+  max-width: 100% !important;
+  margin-bottom: 6pt !important;
+  color: #333333 !important;
+}
+
+.hero-meta-row {
+  margin-bottom: 0 !important;
+  font-size: 9.5pt !important;
+  gap: 6pt 16pt !important;
+}
+
+/* 正文紧凑排布与防跨页腰斩 */
+.resume-main {
+  max-width: 100% !important;
+  padding: 12pt 0 0 !important;
+}
+
+.resume-sec {
+  padding-bottom: 10pt !important;
+  margin-bottom: 10pt !important;
+  border-bottom: 0.6pt solid #cccccc !important;
+}
+
+.resume-sec-last {
+  border-bottom: none !important;
+  margin-bottom: 0 !important;
+}
+
+.sec-title {
+  font-size: 10.5pt !important;
+  margin-bottom: 8pt !important;
+  color: #14202B !important;
+}
+
+.sec-num {
+  color: #14202B !important;
+}
+
+.edu-item,
+.exp-item,
+.project-item,
+.cert-row,
+.skill-row {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.project-item {
+  padding: 8pt 0 !important;
+}
+
+.project-item.is-flagship {
+  border-left: 1.5pt solid #14202B !important;
+  padding-left: 10pt !important;
+  margin-left: 0 !important;
+}
+
+.item-title,
+.project-name {
+  font-size: 11pt !important;
+}
+
+.bullet-list li,
+.star-list li,
+.skill-items {
+  font-size: 9.5pt !important;
+  color: #222222 !important;
+}
+
+.subsection-label-certs {
+  margin-top: 10pt !important;
+  padding-top: 8pt !important;
+}
+
+.cert-row {
+  padding: 5pt 0 !important;
+}
+
+/* 打印态显式显示旗舰项目在线 URL */
+a.print-url {
+  color: #14202B !important;
+  border-bottom: none !important;
+  font-size: 9pt !important;
+}
+
+a.print-url::after {
+  content: " (" attr(href) ")";
+  font-family: var(--font-mono);
+  font-size: 8pt;
+  font-weight: 400;
+  color: #444444;
+  word-break: break-all;
+}
+
+.site-footer {
+  border-top: 0.5pt solid #dddddd !important;
+  background: #ffffff !important;
+}
+
+.footer-inner {
+  max-width: 100% !important;
+  padding: 8pt 0 0 !important;
+  font-size: 8.5pt !important;
+  color: #666666 !important;
+}

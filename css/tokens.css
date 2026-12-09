@@ -1,0 +1,32 @@
+:root {
+  /* Hero 暗海色系（提取自参考图深海与暖金落日庭院） */
+  --bg-hero: #0E1822;
+  --bg-hero-deep: #091119;
+  --bg-nav: rgba(14, 24, 34, 0.92);
+  --text-hero-primary: #EDEAE2;
+  --text-hero-sub: #A8B3BE;
+  --accent-hero-gold: #D4B07A;
+  --border-hero: rgba(212, 176, 122, 0.28);
+
+  /* 正文暖云纸色系 */
+  --bg-page: #F4F1EA;
+  --bg-surface: #FCFBF8;
+  --text-primary: #14202B;
+  --text-secondary: #4A5560;
+  --text-muted: #717A84;
+  --border-subtle: #E2DDD2;
+  --border-strong: #CFC7B8;
+  --accent-bronze: #9C7A4C;
+  --accent-bronze-hover: #7D5F36;
+  --accent-moss: #566335;
+  --accent-moss-soft: rgba(86, 99, 53, 0.12);
+
+  /* 排版与尺度 */
+  --font-sans: system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --max-width: 880px;
+  --hero-max-width: 1040px;
+  --nav-height: 56px;
+  --radius-sm: 4px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
